@@ -1,0 +1,27 @@
+# .NET
+bin/
+obj/
+*.user
+logs/
+
+# Node / frontend
+node_modules/
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# Playwright
+/client/expense-message-parser-ui/playwright-report/
+/client/expense-message-parser-ui/test-results/
+/client/expense-message-parser-ui/blob-report/
+
+# Editor / OS
+.vs/
+.vscode/
+*.swp
+.DS_Store
+
+# Local env overrides
+.env.local
+.env.*.local
